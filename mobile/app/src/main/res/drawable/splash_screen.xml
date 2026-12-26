@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item>
+        <color android:color="#F6F7EF" />
+    </item>
+
+    <item
+        android:gravity="center"
+        android:width="320dp"
+        android:height="320dp">
+
+        <bitmap
+            android:src="@drawable/ondelaga_splash"
+            android:gravity="center" />
+
+    </item>
+
+</layer-list>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Normal app theme -->
+    <style
+        name="Theme.Ondelaga"
+        parent="android:Theme.Material.Light.NoActionBar">
+
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:statusBarColor">#F6F7EF</item>
+        <item name="android:navigationBarColor">#F6F7EF</item>
+
+    </style>
+
+
+    <!-- Splash / launch theme -->
+    <style
+        name="Theme.Ondelaga.Splash"
+        parent="android:Theme.Material.Light.NoActionBar">
+
+        <item name="android:windowBackground">@drawable/splash_screen</item>
+
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:statusBarColor">#F6F7EF</item>
+        <item name="android:navigationBarColor">#F6F7EF</item>
+
+    </style>
+
+</resources>
