@@ -33,3 +33,19 @@ Large binary files are kept out of Git history and hosted in the [**v1.0.0 GitHu
 1. Clone this repository:
    ```bash
    git clone [https://github.com/dhanyashri-kamble/ondelaga-care.git](https://github.com/dhanyashri-kamble/ondelaga-care.git)
+
+## App Screenshots
+
+### English Interface
+<p>
+  <img src="03-result-en.jpeg" alt="Diagnosis Result (English)" width="220" />
+  <img src="04-treatment-en.jpeg" alt="Treatment & Care (English)" width="220" />
+  <img src="05-history-en.jpeg" alt="Scan History (English)" width="220" />
+</p>
+
+### Kannada Interface (with TTS Support)
+<p>
+  <img src="07-scan-kn.jpeg" alt="Leaf Scan (Kannada)" width="220" />
+  <img src="06-result-kn.jpeg" alt="Diagnosis Result (Kannada)" width="220" />
+</p>
+
